@@ -4,7 +4,9 @@
 
 ## 在线游玩
 
-https://yuanshennb66.github.io/yunding-yuqiu/
+**https://yuanshennb66.github.io/yuqiu/**
+
+游戏通过 GitHub Pages 托管在账号主页的 `/yuqiu/` 子路径下，本仓库保存同一份完整游戏源文件 `index.html`。
 
 ## 主要功能
 
@@ -12,12 +14,12 @@ https://yuanshennb66.github.io/yunding-yuqiu/
 - 右下五键：按住「杀/扑」「高/挑」「吊/放」蓄力、松手击球；蓄力越满球速越快、打击反馈越强
 - 电脑端：WASD 移动，鼠标控制视角，J / K / L 按住蓄力击球，空格鱼跃，E 鹰眼，P / Esc 暂停
 - 手机端：角色自动预判跑位，屏幕空白处拖动看方向；左下角「对方场地俯视图」按住划动指定落点，落点会保留
-- 严格单打发球规则：发球区、对角发球区、下手击球低于 1.15m 等
+- 严格单打发球规则：发球区、对角发球区、下手击球低于 1.15m
 - 高球全程追球视角、跳杀慢动作特写、鹰眼回放、实时语音
 
 ## 文件说明
 
-- `index.html`：完整游戏单文件（GitHub Actions 首次运行时自动写入并提交到仓库）
-- `.github/workflows/pages.yml`：自动发布到 GitHub Pages
+- `index.html`：完整游戏单文件（470,147 字节，SHA-256 `01996d8f4bbae433aeb73ebf0f81cd245731574433d061dabd51b02996295472`）
+- `.github/workflows/pages.yml`：校验 `index.html` 完整性
 
 > 如果是在豆包客户端内打开页面，看到的「豆包 AI」字样是豆包客户端叠加的界面水印，不是网页内容；用系统浏览器直接打开上面的在线地址或本地 HTML 文件即可。
